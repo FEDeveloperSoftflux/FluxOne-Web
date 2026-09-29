@@ -1,4 +1,3 @@
-.vscode
 docs
 CLOUD_POS_FIELD_MAPPING.md
 PM.report.md
@@ -6,3 +5,5 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 FluxOne_User_Login_and_Role_Hierarchy.docx
+config.bat
+node_modules

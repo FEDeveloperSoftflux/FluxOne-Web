@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "FluxOne inventory API — Express + PostgreSQL (raw SQL)",
+  "description": "FluxOne inventory API \u2014 Express + PostgreSQL (raw SQL)",
   "main": "index.js",
   "scripts": {
-    "dev": "node --watch index.js",
-    "start": "node index.js",
+    "dev": "node init && node --watch index.js",
+    "start": "node init && node index.js",
     "migrate": "node database/migrate.js",
     "seed": "node database/seeds/seed.js"
   },
